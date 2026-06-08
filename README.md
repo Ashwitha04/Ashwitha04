@@ -40,19 +40,54 @@
 - HTML
 - CSS
 
-## 📂 Projects
+## 🎯 My Projects & Insights
 
-### 🔍 Blockchain Food Safety Data Analysis
-- Performed end-to-end EDA on food supply chain datasets.
-- Identified patterns in product traceability and fraud indicators.
-- Created visualizations and dashboards using Matplotlib and Seaborn.
-- Delivered actionable insights for supply chain transparency.
+### **🔍 Blockchain Food Safety Data Analysis**
 
-### 🚗 IoT Sensor Data Analysis – Over-Speed Detector
-- Processed time-series sensor data using Python.
-- Calculated vehicle speeds and detected threshold violations.
-- Generated reports and visualizations to identify high-risk zones.
-- Supported data-driven decision-making through statistical analysis.
+**🔎 Objective:**
+Analyze food supply chain data to identify traceability patterns, fraud indicators, and improve transparency.
+
+**🛠️ Tools:**
+Python, Pandas, NumPy, Matplotlib, Seaborn
+
+**📋 Process:**
+- Cleaned and preprocessed food supply chain datasets
+- Performed Exploratory Data Analysis (EDA)
+- Handled missing values, outliers, and duplicate records
+- Applied statistical analysis to identify anomalies
+- Created visualizations using bar charts, histograms, and heatmaps
+
+**💡 Insights:**
+- Identified patterns affecting product traceability
+- Detected potential fraud indicators in supply chain records
+- Improved understanding of supply chain transparency
+
+**✅ Result:**
+Delivered actionable business insights through dashboards and reports for better decision-making.
+
+
+### **🚗 IoT Sensor Data Analysis – Over-Speed Detector**
+
+**🔎 Objective:**
+Analyze sensor data to calculate vehicle speed and detect over-speed violations.
+
+**🛠️ Tools:**
+Python, Time-Series Analysis, Statistical Analysis
+
+**📋 Process:**
+- Collected and processed IR sensor data
+- Cleaned and organized time-series datasets
+- Calculated vehicle speed using sensor readings
+- Analyzed speed patterns and threshold violations
+- Generated visual reports and summary statistics
+
+**💡 Insights:**
+- Identified high-risk zones with frequent over-speed incidents
+- Detected trends in vehicle movement patterns
+- Improved monitoring of traffic safety conditions
+
+**✅ Result:**
+Provided data-driven insights to support traffic monitoring and safety planning.
 
 ## 🏆 Certifications
 
